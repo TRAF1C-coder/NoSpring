@@ -73,3 +73,9 @@ NoSpring — независимый игровой проект, создава�
 [![Пожертвовать](https://img.shields.io/badge/Пожертвовать-DonationAlerts-F5A623?style=for-the-badge)](https://www.donationalerts.com/r/nospring_development)
 
 Спасибо за ваш интерес и поддержку!
+
+## Сообщество и новости разработки
+
+Подписывайтесь на официальный Telegram-канал NoSpring, чтобы следить за процессом разработки, демонстрациями игровых механик, скриншотами, анонсами и предстоящими обновлениями.
+
+[![Telegram](https://img.shields.io/badge/Telegram-NoSpring%20Development-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nospringdev)
