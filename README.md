@@ -59,3 +59,13 @@ There is currently no confirmed release date.
 Feedback, suggestions, and constructive criticism are welcome. Bugs and technical issues can be reported through the Issues section.
 
 **The project is actively under development. Thank you for your interest and support!**
+
+## Support the Development
+
+NoSpring is an independent solo development project.
+
+If you would like to support the development of the game, you can do so through the official Boosty page.
+
+Support is entirely voluntary. Every contribution helps the project grow.
+
+[![Support on Boosty](https://img.shields.io/badge/Support-Boosty-F15F2C?style=for-the-badge)](https://boosty.to/nospring)
