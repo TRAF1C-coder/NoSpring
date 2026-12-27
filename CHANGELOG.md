@@ -1,17 +1,15 @@
-История обновлений
+# Changelog
 
-В данном документе фиксируются основные изменения проекта Winter.
+This document records the major changes made to the Winter project.
 
-[0.1.5] — 27.12.2026
+## [0.1.5] — 2026-12-27
 
-Первая публичная версия
+### First Public Release
 
-Публикация первого экспериментального прототипа игры.
+- Release of the first experimental game prototype.
+- Showcase of the project's current state.
+- Beginning of public development.
 
-Демонстрация текущего состояния проекта.
+### Notes
 
-Начало публичного отслеживания разработки.
-
-Примечания
-
-Проект находится на ранней стадии разработки. Игровые механики, графика, модели и анимации могут существенно измениться в последующих обновлениях.
+The project is currently in the early stages of development. Gameplay mechanics, graphics, models, and animations may change with future updates.
