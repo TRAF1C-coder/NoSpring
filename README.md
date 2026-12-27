@@ -1,12 +1,12 @@
-# WINTER — Post-Apocalyptic Survival FPS
+# NoSpring — Post-Apocalyptic Survival FPS
 
-[English](README.md) | [Русский](README_RU.md)
+[English](https://github.com/TRAF1C-coder/NoSpring/blob/main/README.md) | [Русский](https://github.com/TRAF1C-coder/NoSpring/blob/main/README_RU.md)
 
-> Winter is the project's working title and may change during development.
+> The war ended. The winter did not.
 
 ## About the Project
 
-Winter is a single-player post-apocalyptic first-person shooter with survival elements, developed using the Unity game engine.
+NoSpring is a single-player post-apocalyptic first-person shooter with survival elements, developed using the Unity game engine.
 
 The game takes place 35 years after a nuclear war. The planet's climate has changed irreversibly, plunging the world into an endless winter. The remnants of humanity struggle to survive among ruined cities, extreme weather conditions, mutated creatures, and hostile factions.
 
@@ -32,7 +32,7 @@ Many character models, animations, user interfaces, sounds, and gameplay systems
 
 ## Development Process
 
-Winter is a solo development project that utilizes modern development tools and artificial intelligence technologies.
+NoSpring is a solo development project that utilizes modern development tools and artificial intelligence technologies.
 
 The primary focus is on gradually improving gameplay mechanics, technical systems, visual quality, and narrative design.
 
@@ -52,7 +52,7 @@ Development follows an iterative approach, progressing from prototyping and test
 
 ## Important Information
 
-The game's title, storyline, visual style, gameplay mechanics, and other elements may change significantly throughout development.
+The game's storyline, visual style, gameplay mechanics, and other elements may change significantly throughout development.
 
 There is currently no confirmed release date.
 
