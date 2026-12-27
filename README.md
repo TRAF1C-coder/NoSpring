@@ -75,3 +75,9 @@ All financial support is entirely voluntary. Every contribution helps the projec
 [![Donate](https://img.shields.io/badge/Donate-DonationAlerts-F5A623?style=for-the-badge)](https://www.donationalerts.com/r/nospring_development)
 
 Thank you for your interest and support!
+
+## Community and Development News
+
+Follow the official NoSpring Telegram channel to stay up to date with development progress, gameplay demonstrations, screenshots, announcements, and upcoming updates.
+
+[![Telegram](https://img.shields.io/badge/Telegram-NoSpring%20Development-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nospringdev)
