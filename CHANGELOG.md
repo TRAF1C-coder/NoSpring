@@ -31,3 +31,40 @@ The project is currently in the early stages of development. Gameplay mechanics,
 - Added original narration recorded by the developer for the opening cinematic.
 - Reworked cinematic timing and synchronized subtitles with the narration.
 - Removed the temporary voice line from the opening campfire scene.
+
+## [0.1.7] — 2026-12-27
+
+### World and Environment
+
+- Significantly redesigned and expanded the starting location.
+- Increased the number of buildings in the starting area from 5 to 11.
+- Added a new residential district featuring 10 buildings, including an accessible three-story building with furnished interiors.
+- Added garages, a boiler house, an abandoned vehicle, and a utility courtyard.
+- Improved architectural variety, including building facades, roof designs, floor counts, and levels of structural damage.
+- Added collapsed floors, damaged balconies, exposed reinforcement bars, furniture, and environmental details.
+- Added an abandoned bus, a shop, a wooden house with a veranda, and playground swings.
+- Improved the winter atmosphere with additional snow and icicles.
+
+### Audio
+
+- Added distinct footstep sounds for snow and hard surfaces.
+- Introduced eight sound variations for each surface type to reduce repetition.
+- Synchronized footstep sounds with character movement.
+- Reduced footstep volume while crouching.
+- Added spatial NPC footstep audio with directional sound and distance-based attenuation.
+
+### Bug Fixes
+
+- Fixed collision issues with damaged walls, balconies, railings, and window frames.
+- Fixed collision issues with furniture and abandoned bus components.
+
+### Technical Improvements
+
+- Created new environmental assets without introducing third-party dependencies.
+- Successfully tested environmental collisions, stair navigation, footstep synchronization, and spatial NPC audio.
+
+### Notes
+
+This update focuses on expanding the game world, improving environmental detail, and creating a more immersive atmosphere.
+
+NoSpring remains in early development, and all gameplay systems and visual elements are subject to further improvements.
