@@ -63,8 +63,3 @@ The project is currently in the early stages of development. Gameplay mechanics,
 - Created new environmental assets without introducing third-party dependencies.
 - Successfully tested environmental collisions, stair navigation, footstep synchronization, and spatial NPC audio.
 
-### Notes
-
-This update focuses on expanding the game world, improving environmental detail, and creating a more immersive atmosphere.
-
-NoSpring remains in early development, and all gameplay systems and visual elements are subject to further improvements.
