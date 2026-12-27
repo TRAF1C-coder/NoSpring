@@ -1,59 +1,61 @@
 # WINTER — Post-Apocalyptic Survival FPS
 
-> Winter — рабочее название проекта, которое может измениться в процессе разработки.
+[English](README.md) | [Русский](README_RU.md)
 
-## О проекте
+> Winter is the project's working title and may change during development.
 
-Winter — одиночный постапокалиптический шутер от первого лица с элементами выживания, разрабатываемый на движке Unity.
+## About the Project
 
-Действие игры разворачивается спустя 35 лет после ядерной войны. Климат планеты необратимо изменился, а мир оказался во власти бесконечной зимы. Остатки человечества пытаются выжить среди разрушенных городов, аномальных погодных явлений, мутировавших существ и враждебных группировок.
+Winter is a single-player post-apocalyptic first-person shooter with survival elements, developed using the Unity game engine.
 
-Основными источниками вдохновения являются серии S.T.A.L.K.E.R., Metro и Dying Light. При этом проект стремится сформировать собственный мир, историю, атмосферу и игровые механики.
+The game takes place 35 years after a nuclear war. The planet's climate has changed irreversibly, plunging the world into an endless winter. The remnants of humanity struggle to survive among ruined cities, extreme weather conditions, mutated creatures, and hostile factions.
 
-## Планируемые особенности
+The project draws inspiration from the S.T.A.L.K.E.R., Metro, and Dying Light series while aiming to establish its own world, story, atmosphere, and gameplay mechanics.
 
-- Сюжетная кампания с нелинейными решениями и несколькими концовками.
-- Исследование постапокалиптических локаций.
-- Динамические метели и погодные условия, влияющие на игровой процесс.
-- Перестрелки с упором на реалистичное оружейное поведение.
-- Мутанты, дикие животные и враждебные группировки.
-- Система торговли на основе бартера.
-- Охота, приготовление пищи и создание предметов.
-- Живой мир с событиями, происходящими независимо от игрока.
-- Полуреалистичная графика и атмосферное звуковое сопровождение.
+## Planned Features
 
-## Текущее состояние разработки
+- A story-driven campaign with branching choices and multiple endings.
+- Exploration of post-apocalyptic environments.
+- Dynamic blizzards and weather conditions that affect gameplay.
+- Gunplay focused on realistic weapon handling.
+- Mutants, wildlife, and hostile factions.
+- A barter-based trading system.
+- Hunting, cooking, and crafting.
+- A living world with events occurring independently of the player.
+- Semi-realistic visuals and immersive sound design.
 
-Проект находится на ранней стадии разработки. Опубликованная версия является экспериментальным прототипом, предназначенным для демонстрации базовых игровых механик и дальнейшего развития проекта.
+## Current Development Status
 
-Многие модели, анимации, интерфейсы, звуки и игровые системы являются временными и будут дорабатываться либо полностью заменяться.
+The project is currently in the early stages of development. The publicly available version is an experimental prototype intended to showcase core gameplay mechanics and serve as a foundation for further development.
 
-## Как происходит разработка
+Many character models, animations, user interfaces, sounds, and gameplay systems are temporary and will be improved or completely replaced.
 
-Проект разрабатывается одним человеком с использованием современных инструментов разработки и технологий искусственного интеллекта.
+## Development Process
 
-Основное внимание уделяется постепенному развитию игровых механик, технической составляющей, визуального оформления и сюжетной части.
+Winter is a solo development project that utilizes modern development tools and artificial intelligence technologies.
 
-Разработка ведётся итеративно: от создания прототипов и тестирования отдельных механик до их полноценной реализации.
+The primary focus is on gradually improving gameplay mechanics, technical systems, visual quality, and narrative design.
 
-## Дальнейшие планы
+Development follows an iterative approach, progressing from prototyping and testing individual mechanics to their full implementation.
 
-- [ ] Улучшение графики и визуального оформления.
-- [ ] Переработка моделей персонажей и анимаций.
-- [ ] Развитие боевой системы.
-- [ ] Создание игровых локаций.
-- [ ] Реализация искусственного интеллекта NPC.
-- [ ] Разработка системы выживания.
-- [ ] Реализация сюжетной кампании и дополнительных заданий.
-- [ ] Оптимизация производительности.
-- [ ] Исследование возможности реализации кооперативного режима.
+## Development Roadmap
 
-## Важная информация
+- [ ] Improve graphics and visual presentation.
+- [ ] Rework character models and animations.
+- [ ] Expand and refine the combat system.
+- [ ] Create playable locations.
+- [ ] Implement NPC artificial intelligence.
+- [ ] Develop survival mechanics.
+- [ ] Implement the main storyline and side quests.
+- [ ] Optimize performance.
+- [ ] Explore the possibility of cooperative multiplayer.
 
-Название, сюжет, визуальный стиль, игровые механики и другие элементы проекта могут существенно измениться в ходе разработки.
+## Important Information
 
-Точные сроки выхода игры на данный момент не установлены.
+The game's title, storyline, visual style, gameplay mechanics, and other elements may change significantly throughout development.
 
-Обратная связь, предложения и конструктивная критика приветствуются. Об ошибках можно сообщать через раздел Issues.
+There is currently no confirmed release date.
 
-**Проект активно развивается. Спасибо за интерес к разработке!**
+Feedback, suggestions, and constructive criticism are welcome. Bugs and technical issues can be reported through the Issues section.
+
+**The project is actively under development. Thank you for your interest and support!**
