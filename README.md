@@ -62,10 +62,16 @@ Feedback, suggestions, and constructive criticism are welcome. Bugs and technica
 
 ## Support the Development
 
-NoSpring is an independent solo development project.
+NoSpring is an independent game project developed by a solo developer.
 
-If you would like to support the development of the game, you can do so through the official Boosty page.
+If you enjoy the project and would like to support its continued development, you can do so through the following platforms:
 
-Support is entirely voluntary. Every contribution helps the project grow.
+- **Boosty** — monthly subscriptions, development diaries, and exclusive materials.
+- **DonationAlerts** — one-time voluntary donations.
+
+All financial support is entirely voluntary. Every contribution helps the project grow and supports its further development.
 
 [![Support on Boosty](https://img.shields.io/badge/Support-Boosty-F15F2C?style=for-the-badge)](https://boosty.to/nospring)
+[![Donate](https://img.shields.io/badge/Donate-DonationAlerts-F5A623?style=for-the-badge)](https://www.donationalerts.com/r/nospring_development)
+
+Thank you for your interest and support!
